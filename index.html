@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Cửa Hàng Quần Áo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cửa Hàng Quần Áo</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Trang Chủ</a></li>
+                <li><a href="#">Sản Phẩm</a></li>
+                <li><a href="#">Giới Thiệu</a></li>
+                <li><a href="#">Liên Hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="banner">
+            <h2>Chào mừng đến với cửa hàng!</h2>
+            <p>Khám phá các mẫu quần áo mới nhất, thời trang nhất.</p>
+        </section>
+        <section id="products">
+            <h2>Sản Phẩm Nổi Bật</h2>
+            <div class="product-list" id="productList"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Cửa Hàng Quần Áo. All rights reserved.</p>
+    </footer>
+    <script>
+    const products = [
+        {
+            name: "Áo Thun Nam Basic",
+            price: "150.000đ",
+            img: "images/jacket1.jpg"
+        },
+        {
+            name: "Váy Nữ Dạo Phố",
+            price: "350.000đ",
+            img: "images/jeans1.jpg"
+        },
+        {
+            name: "Quần Jeans Trẻ Trung",
+            price: "250.000đ",
+            img: "images/shirt1.jpg"
+        }
+    ];
+
+    function renderProducts() {
+        const productList = document.getElementById('productList');
+        productList.innerHTML = products.map(product => `
+            <div class="product">
+                <img src="${product.img}" alt="${product.name}">
+                <h3>${product.name}</h3>
+                <p>Giá: <strong>${product.price}</strong></p>
+                <button>Mua ngay</button>
+            </div>
+        `).join('');
+    }
+
+    document.addEventListener('DOMContentLoaded', renderProducts);
+    </script>
+</body>
+</html>

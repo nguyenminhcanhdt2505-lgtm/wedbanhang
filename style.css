@@ -1,0 +1,26 @@
+
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f4; }
+    header { background: #222; color: #fff; padding: 20px 0; text-align: center; }
+    header nav ul { list-style: none; padding: 0; margin: 10px 0 0 0; display: flex; justify-content: center; }
+    header nav ul li { margin: 0 15px; }
+    header nav ul li a { color: #fff; text-decoration: none; font-weight: bold; }
+    #banner { background: #fffbe7; padding: 40px 20px; text-align: center; }
+    #products { padding: 30px 10%; background: #fff; }
+    .product-list { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; }
+    .product { background: #fafafa; border: 1px solid #ddd; border-radius: 8px; width: 30%; box-sizing: border-box; padding: 20px; text-align: center; transition: box-shadow 0.2s; }
+    .product:hover { box-shadow: 0 0 10px #ccc; }
+    .product img {
+        width: 100%;
+        max-width: 120px;   /* Ảnh nhỏ lại */
+        height: auto;
+        border-radius: 6px;
+        display: block;
+        margin: 0 auto 10px auto;
+    }
+    .product h3 { margin: 10px 0 5px 0; }
+    .product p { color: #888; }
+    footer { background: #222; color: #fff; padding: 15px 0; text-align: center; margin-top: 30px; }
+    @media (max-width: 900px) {
+        .product-list { flex-direction: column; align-items: center; }
+        .product { width: 90%; }
+    }
